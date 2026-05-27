@@ -1,0 +1,28 @@
+text,label
+"Your bank account is suspended. Click here to verify immediately",phishing
+"Congratulations! You won a free iPhone. Claim now!",phishing
+"Urgent: Update your password using this link",phishing
+"Click here to reset your PayPal password",phishing
+"Verify your account now to avoid suspension",phishing
+"Security alert! Login immediately to secure your account",phishing
+"You have won a lottery of $5000",phishing
+"Update your banking details now",phishing
+"Your Netflix account has expired. Renew now",phishing
+"Confirm your credit card information immediately",phishing
+"Limited time offer! Click to claim reward",phishing
+"Your email account will be deleted unless verified",phishing
+"Suspicious login detected. Verify now",phishing
+"Meeting scheduled for tomorrow at 10 AM",safe
+"Please find attached the project report",safe
+"Your Amazon order has been shipped",safe
+"Lunch at 1 PM today?",safe
+"Invoice for your recent purchase attached",safe
+"Team meeting starts at 3 PM",safe
+"Happy birthday! Have a great day",safe
+"Can we reschedule our appointment?",safe
+"Project submission deadline is next week",safe
+"Your package will arrive tomorrow",safe
+"Let's catch up this weekend",safe
+"Monthly salary credited successfully",safe
+"Dinner plan tonight?",safe
+"Please review the attached document",safe
